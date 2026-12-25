@@ -50,7 +50,7 @@
     "tabNavigation": "Navigation par onglets"
   },
   "intro": {
-    "lead": "Responsable QA à Rouen. Je vérifie que les logiciels tiennent leurs promesses.",
+    "lead": "Responsable QA à Rouen. Je vérifie que les logiciels tiennent leurs promesses et j’aide les développeurs à passer au code assisté par IA.",
     "photoAlt": "Portrait de {{name}}",
     "keywords": {
       "strategy": {
@@ -65,8 +65,8 @@
       },
       "training": {
         "title": "Formation",
-        "short": "Les tests, côté développeurs",
-        "full": "Bonnes pratiques de test pour les développeurs"
+        "short": "Tests et code assisté par IA",
+        "full": "Développeurs formés aux tests et au code assisté par IA"
       }
     }
   },
