@@ -140,7 +140,7 @@ export default function AdminSkills() {
   return (
     <div className="space-y-6">
       <div className="flex items-center justify-between">
-        <h2 className="text-2xl font-bold">Compétences techniques</h2>
+        <h1 className="font-serif text-3xl font-medium">Compétences techniques</h1>
         <Button onClick={openCreateDialog} disabled={!categories?.length}>
           <Plus className="mr-2 h-4 w-4" />
           Ajouter

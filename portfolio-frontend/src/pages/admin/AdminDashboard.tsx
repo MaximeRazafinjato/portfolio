@@ -1,127 +1,54 @@
 import { Link } from 'react-router-dom'
-import {
-  User,
-  Link as LinkIcon,
-  Languages,
-  Briefcase,
-  GraduationCap,
-  FolderOpen,
-  Code,
-  Heart,
-  Rocket,
-  FileText,
-  ChevronRight,
-} from 'lucide-react'
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
-import { usePersonalInfoQuery, useSocialLinksQuery, useLanguagesQuery } from '@/domains/profile'
-import { useExperiencesQuery, useEducationQuery } from '@/domains/career'
-import {
-  useSkillCategoriesQuery,
-  useSkillsQuery,
-  useSoftSkillsQuery,
-  useProjectsQuery,
-} from '@/domains/portfolio'
+import { ChevronRight } from 'lucide-react'
+import { ADMIN_SECTION_GROUPS } from '@/constants/admin-sections'
 import { useArticlesQuery } from '@/domains/blog'
-
-const SECTIONS = [
-  { to: '/admin/personal-info', label: 'Infos personnelles', icon: User, useQuery: usePersonalInfoQuery, isSingleton: true },
-  { to: '/admin/social-links', label: 'Réseaux sociaux', icon: LinkIcon, useQuery: useSocialLinksQuery },
-  { to: '/admin/languages', label: 'Langues', icon: Languages, useQuery: useLanguagesQuery },
-  { to: '/admin/experiences', label: 'Expériences', icon: Briefcase, useQuery: useExperiencesQuery },
-  { to: '/admin/education', label: 'Parcours', icon: GraduationCap, useQuery: useEducationQuery },
-  { to: '/admin/skill-categories', label: 'Catégories compétences', icon: FolderOpen, useQuery: useSkillCategoriesQuery },
-  { to: '/admin/skills', label: 'Compétences', icon: Code, useQuery: useSkillsQuery },
-  { to: '/admin/soft-skills', label: 'Soft skills', icon: Heart, useQuery: useSoftSkillsQuery },
-  { to: '/admin/projects', label: 'Projets', icon: Rocket, useQuery: useProjectsQuery },
-  { to: '/admin/blog', label: 'Blog', icon: FileText, useQuery: useArticlesQuery },
-]
-
-function DashboardCard({
-  to,
-  label,
-  icon: Icon,
-  count,
-  isSingleton,
-}: {
-  to: string
-  label: string
-  icon: React.ComponentType<{ className?: string }>
-  count?: number
-  isSingleton?: boolean
-}) {
-  return (
-    <Link to={to}>
-      <Card className="transition-colors hover:bg-muted/50">
-        <CardContent className="flex items-center justify-between p-4">
-          <div className="flex items-center gap-3">
-            <div className="rounded-lg bg-primary/10 p-2">
-              <Icon className="h-5 w-5 text-primary" />
-            </div>
-            <div>
-              <p className="font-medium">{label}</p>
-              <p className="text-sm text-muted-foreground">
-                {isSingleton ? (count ? 'Configuré' : 'Non configuré') : `${count ?? 0} élément${(count ?? 0) > 1 ? 's' : ''}`}
-              </p>
-            </div>
-          </div>
-          <ChevronRight className="h-5 w-5 text-muted-foreground" />
-        </CardContent>
-      </Card>
-    </Link>
-  )
-}
+import { useEducationQuery, useExperiencesQuery } from '@/domains/career'
+import { useProjectsQuery, useSkillCategoriesQuery, useSkillsQuery, useSoftSkillsQuery } from '@/domains/portfolio'
+import { useLanguagesQuery, useSocialLinksQuery } from '@/domains/profile'
 
 export default function AdminDashboard() {
-  const personalInfo = usePersonalInfoQuery()
-  const socialLinks = useSocialLinksQuery()
-  const languages = useLanguagesQuery()
-  const experiences = useExperiencesQuery()
-  const education = useEducationQuery()
-  const skillCategories = useSkillCategoriesQuery()
-  const skills = useSkillsQuery()
-  const softSkills = useSoftSkillsQuery()
-  const projects = useProjectsQuery()
-  const articles = useArticlesQuery()
+  const { data: socialLinks } = useSocialLinksQuery()
+  const { data: languages } = useLanguagesQuery()
+  const { data: experiences } = useExperiencesQuery()
+  const { data: education } = useEducationQuery()
+  const { data: skillCategories } = useSkillCategoriesQuery()
+  const { data: skills } = useSkillsQuery()
+  const { data: softSkills } = useSoftSkillsQuery()
+  const { data: projects } = useProjectsQuery()
+  const { data: articles } = useArticlesQuery({ includeUnpublished: true })
 
-  const getCounts = () => ({
-    '/admin/personal-info': personalInfo.data ? 1 : 0,
-    '/admin/social-links': socialLinks.data?.length ?? 0,
-    '/admin/languages': languages.data?.length ?? 0,
-    '/admin/experiences': experiences.data?.length ?? 0,
-    '/admin/education': education.data?.length ?? 0,
-    '/admin/skill-categories': skillCategories.data?.length ?? 0,
-    '/admin/skills': skills.data?.length ?? 0,
-    '/admin/soft-skills': softSkills.data?.length ?? 0,
-    '/admin/projects': projects.data?.length ?? 0,
-    '/admin/blog': articles.data?.items?.length ?? 0,
-  })
-
-  const counts = getCounts()
+  const counts: Record<string, number | undefined> = {
+    '/admin/social-links': socialLinks?.length,
+    '/admin/languages': languages?.length,
+    '/admin/experiences': experiences?.length,
+    '/admin/education': education?.length,
+    '/admin/skill-categories': skillCategories?.length,
+    '/admin/skills': skills?.length,
+    '/admin/soft-skills': softSkills?.length,
+    '/admin/projects': projects?.length,
+    '/admin/blog': articles?.totalCount,
+  }
 
   return (
-    <div className="space-y-6">
-      <div>
-        <h2 className="text-2xl font-bold">Dashboard</h2>
-        <p className="text-muted-foreground">Gérez le contenu de votre portfolio</p>
-      </div>
-
-      <Card>
-        <CardHeader>
-          <CardTitle>Sections</CardTitle>
-        </CardHeader>
-        <CardContent className="grid gap-4 md:grid-cols-2">
-          {SECTIONS.map((section) => (
-            <DashboardCard
-              key={section.to}
-              to={section.to}
-              label={section.label}
-              icon={section.icon}
-              count={counts[section.to as keyof typeof counts]}
-              isSingleton={section.isSingleton}
-            />
-          ))}
-        </CardContent>
-      </Card>
+    <div className="space-y-10">
+      <h1 className="font-serif text-4xl font-medium">Contenu du site</h1>
+      {ADMIN_SECTION_GROUPS.map(({ title, sections }) => (
+        <section key={title}>
+          <h2 className="mb-2 text-lg font-semibold">{title}</h2>
+          <ul className="border-b">
+            {sections.map(({ to, label, icon: Icon }) => (
+              <li key={to} className="border-t">
+                <Link to={to} className="flex min-h-14 items-center gap-4 px-2 hover:bg-muted">
+                  <Icon className="size-5 text-rust" />
+                  <span className="mr-auto font-medium">{label}</span>
+                  <span className="tabular-nums text-muted-foreground">{counts[to]}</span>
+                  <ChevronRight className="size-5 text-muted-foreground" />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
     </div>
   )
 }

@@ -44,9 +44,9 @@ export default function AdminBlogEditor() {
             <ArrowLeft className="h-4 w-4" />
           </Link>
         </Button>
-        <h2 className="text-2xl font-bold">
+        <h1 className="font-serif text-3xl font-medium">
           {isEditing ? 'Modifier l\'article' : 'Nouvel article'}
-        </h2>
+        </h1>
       </div>
 
       <BlogEditorForm article={article} isEditing={isEditing} />

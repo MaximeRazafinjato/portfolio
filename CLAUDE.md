@@ -38,7 +38,7 @@ dotnet ef database update --project Portfolio.Infrastructure --startup-project P
 
 **Structure clé :**
 - `src/components/ui/` — Primitives UI (shadcn/ui)
-- `src/components/features/` — Composants par feature (About, Admin, Blog, Contact, Experience)
+- `src/components/features/` — Composants par feature (Admin, Home)
 - `src/components/layout/` — Layouts
 - `src/pages/` — Pages routées (HomePage, blog/, admin/)
 - `src/domains/` — Logique métier par domaine (blog, career, files, portfolio, profile), chaque domaine expose `queries.ts`, `mutations.ts`, `types.ts`, `constants.ts`

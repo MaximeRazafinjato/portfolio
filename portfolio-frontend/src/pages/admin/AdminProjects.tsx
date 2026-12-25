@@ -155,7 +155,7 @@ export default function AdminProjects() {
   return (
     <div className="space-y-6">
       <div className="flex items-center justify-between">
-        <h2 className="text-2xl font-bold">Projets</h2>
+        <h1 className="font-serif text-3xl font-medium">Projets</h1>
         <Button onClick={openCreateDialog}>
           <Plus className="mr-2 h-4 w-4" />
           Ajouter

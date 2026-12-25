@@ -8,83 +8,31 @@
     "notFoundDescription": "The page you are looking for does not exist or has been moved."
   },
   "nav": {
-    "about": "About",
-    "experience": "Experience",
+    "me": "Me",
+    "journey": "Journey",
     "projects": "Projects",
-    "skills": "Skills",
     "blog": "Blog",
-    "contact": "Contact"
-  },
-  "hero": {
-    "greeting": "Hello, I'm",
-    "title": "QA Lead & Full-Stack Developer",
-    "subtitle": "I strive to deliver products that exceed expectations. My approach combines technical expertise with cultural richness for innovative and tailored solutions.",
-    "cta": {
-      "contact": "Contact me",
-      "projects": "View my projects",
-      "downloadCv": "Download CV"
-    }
-  },
-  "about": {
-    "title": "About",
-    "description": "Versatile profile combining development, quality assurance and project management. My international background has allowed me to develop a global vision and great adaptability.",
-    "timeline": {
-      "title": "My international journey"
-    },
-    "languages": {
-      "title": "Languages",
-      "native": "Native",
-      "fluent": "Fluent",
-      "advanced": "Advanced",
-      "intermediate": "Intermediate",
-      "basic": "Basic"
-    }
-  },
-  "experience": {
-    "title": "Experience",
-    "present": "Present"
+    "contact": "Contact",
+    "cv": "CV",
+    "otherLanguage": "Français",
+    "reach": "Contact"
   },
   "projects": {
-    "title": "Projects",
-    "viewCode": "View code",
-    "viewDemo": "View demo"
-  },
-  "skills": {
-    "title": "Skills",
-    "categories": {
-      "development": "Development",
-      "testing": "Testing",
-      "devops": "DevOps / CI-CD",
-      "cloud": "Cloud / AI",
-      "management": "Project Management",
-      "tools": "Tools",
-      "softSkills": "Soft Skills"
-    }
+    "title": "Personal projects"
   },
   "blog": {
     "title": "Blog",
-    "readMore": "Read more",
     "readTime": "{{minutes}} min read",
     "noArticles": "No articles yet.",
     "backToList": "Back to blog",
-    "viewAll": "View all articles"
+    "previousPage": "Previous page",
+    "nextPage": "Next page"
   },
   "contact": {
-    "title": "Contact",
-    "subtitle": "Have a question or a proposal? Feel free to reach out.",
-    "form": {
-      "name": "Name",
-      "email": "Email",
-      "subject": "Subject",
-      "message": "Message",
-      "submit": "Send",
-      "sending": "Sending...",
-      "success": "Message sent successfully!",
-      "error": "An error occurred. Please try again."
-    }
-  },
-  "footer": {
-    "rights": "All rights reserved"
+    "title": "Get in touch",
+    "write": "Email",
+    "call": "Call",
+    "cv": "CV (PDF)"
   },
   "common": {
     "loading": "Loading...",
@@ -99,10 +47,33 @@
   "accessibility": {
     "skipToContent": "Skip to main content",
     "mainNavigation": "Main navigation",
-    "toggleTheme": "Toggle theme",
-    "toggleLanguage": "Change language",
-    "openMenu": "Open menu",
-    "closeMenu": "Close menu",
-    "socialLinks": "Social links"
+    "tabNavigation": "Tab navigation"
+  },
+  "intro": {
+    "lead": "QA lead in Rouen, France. I make sure software keeps its promises.",
+    "photoAlt": "Portrait of {{name}}",
+    "keywords": {
+      "strategy": {
+        "title": "Strategy",
+        "short": "Test plans and test books",
+        "full": "Quality assurance plans, test books"
+      },
+      "automation": {
+        "title": "Automation",
+        "short": "Playwright, GitLab CI",
+        "full": "Playwright, Selenium, xUnit, GitLab CI"
+      },
+      "training": {
+        "title": "Training",
+        "short": "Testing, for developers",
+        "full": "Good testing practices for developers"
+      }
+    }
+  },
+  "journey": {
+    "mapLabel": "Map of the journey: Antananarivo, Dakar, Mauritius and Rouen",
+    "indianOcean": "Indian Ocean",
+    "yearsLabel": "Journey years",
+    "stepsLabel": "Journey steps"
   }
 }
