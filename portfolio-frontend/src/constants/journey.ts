@@ -23,7 +23,7 @@ export const MAP_CITIES: MapCity[] = [
     matches: ['tananarive', 'antananarivo'],
     label: { fr: 'Tananarive', en: 'Antananarivo' },
     anchor: 'end',
-    mobileOffset: [-24, -22],
+    mobileOffset: [-34, -18],
     desktopOffset: [-18, 36],
   },
   {
@@ -34,8 +34,8 @@ export const MAP_CITIES: MapCity[] = [
     matches: ['dakar'],
     label: { fr: 'Dakar', en: 'Dakar' },
     anchor: 'start',
-    mobileOffset: [-22, -32],
-    desktopOffset: [-34, -24],
+    mobileOffset: [34, -22],
+    desktopOffset: [26, -20],
   },
   {
     id: 'mauritius',
@@ -45,7 +45,7 @@ export const MAP_CITIES: MapCity[] = [
     matches: ['maurice', 'mauritius'],
     label: { fr: 'Maurice', en: 'Mauritius' },
     anchor: 'middle',
-    mobileOffset: [10, -30],
+    mobileOffset: [10, 56],
     desktopOffset: [-4, 44],
   },
   {
@@ -56,8 +56,8 @@ export const MAP_CITIES: MapCity[] = [
     matches: ['rouen'],
     label: { fr: 'Rouen', en: 'Rouen' },
     anchor: 'start',
-    mobileOffset: [28, -14],
-    desktopOffset: [20, -14],
+    mobileOffset: [36, -22],
+    desktopOffset: [28, -20],
   },
 ]
 

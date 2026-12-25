@@ -181,9 +181,17 @@
     stroke-width: 10px;
   }
 
-  .map-city.is-active circle {
+  .map-city.is-active text {
     fill: var(--sun);
-    stroke: var(--sun);
+  }
+
+  .map-pin {
+    fill: var(--sun);
+    fill-rule: evenodd;
+    paint-order: stroke;
+    stroke: var(--night);
+    stroke-width: 5px;
+    transform: scale(1.35);
   }
 
   .journey-dock {
@@ -513,8 +521,8 @@
       stroke-width: 7px;
     }
 
-    .map-city.is-active circle {
-      animation: city-pulse 1.8s ease-out infinite;
+    .map-pin {
+      transform: none;
     }
 
     .journey-dock {
@@ -670,17 +678,6 @@
     .hero-edge,
     .journey-map {
       clip-path: url(#map-wave-narrow);
-    }
-  }
-
-  @keyframes city-pulse {
-    from {
-      stroke-opacity: 0.8;
-      stroke-width: 4;
-    }
-    to {
-      stroke-opacity: 0;
-      stroke-width: 38;
     }
   }
 }
