@@ -18,7 +18,8 @@
     "reach": "Me joindre"
   },
   "projects": {
-    "title": "Projets personnels"
+    "title": "Projets personnels",
+    "others": "Mes autres projets sur GitHub"
   },
   "blog": {
     "title": "Blog",

@@ -1,26 +1,11 @@
 export const fallbackProjects = [
   {
-    name: 'POC-Keycloak',
-    descriptionFr: 'Une connexion sécurisée de bout en bout : identification OIDC, rôles et déconnexion unique.',
-    descriptionEn: 'Secure sign-in from end to end: OIDC authentication, roles and single logout.',
-    githubUrl: 'https://github.com/MaximeRazafinjato/POC-Keycloak',
-  },
-  {
-    name: 'POC-SIG',
-    descriptionFr: 'Une carte interactive pour consulter, sélectionner et exporter des données géographiques.',
-    descriptionEn: 'An interactive map to browse, select and export geographic data.',
-    githubUrl: 'https://github.com/MaximeRazafinjato/POC-SIG',
-  },
-  {
-    name: 'POC Mindmap',
-    descriptionFr: 'Un fichier Excel en entrée, une carte mentale interactive en sortie.',
-    descriptionEn: 'An Excel file goes in, an interactive mind map comes out.',
-    githubUrl: 'https://github.com/MaximeRazafinjato/poc-mindmap',
-  },
-  {
-    name: 'AFKTradeNotification',
-    descriptionFr: 'Un message Discord quand un joueur de Path of Exile propose un échange pendant votre absence.',
-    descriptionEn: 'A Discord message when a Path of Exile player offers a trade while you are away.',
-    githubUrl: 'https://github.com/MaximeRazafinjato/AFKTradeNotification',
+    name: 'Tily',
+    descriptionFr:
+      'Un terminal Windows pour suivre plusieurs agents Claude Code à la fois, avec vue Git, worktrees et navigateur intégré.',
+    descriptionEn:
+      'A Windows terminal to keep track of several Claude Code agents at once, with a Git view, worktrees and a built-in browser.',
+    githubUrl: 'https://github.com/MaximeRazafinjato/tily',
+    imageUrl: '/images/tily.webp',
   },
 ]
