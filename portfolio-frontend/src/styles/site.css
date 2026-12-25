@@ -9,8 +9,8 @@
   }
 
   .site :is(h1, h2, h3) {
-    font-family: var(--font-serif);
-    font-weight: 500;
+    font-family: var(--font-display);
+    font-weight: 700;
     letter-spacing: -0.02em;
     line-height: 1.05;
   }
@@ -65,9 +65,9 @@
   }
 
   .site-nav-name {
-    font-family: var(--font-serif);
+    font-family: var(--font-display);
     font-size: 19px;
-    font-weight: 500;
+    font-weight: 700;
   }
 
   .tab-bar {
@@ -229,7 +229,7 @@
   .article-body blockquote {
     padding: 16px 22px;
     background: var(--mist);
-    font-family: var(--font-serif);
+    font-family: var(--font-display);
   }
 
   .article-body :not(pre) > code {

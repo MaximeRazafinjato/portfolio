@@ -11,8 +11,8 @@ export default function NotFoundPage() {
   return (
     <main className="grid min-h-svh place-content-center gap-5 bg-night px-6 text-white">
       <SEO title={t('seo.notFoundTitle')} description={t('seo.notFoundDescription')} noIndex />
-      <p className="font-serif text-8xl text-sun">404</p>
-      <h1 className="font-serif text-4xl">{t('notFound.title')}</h1>
+      <p className="font-display text-8xl font-bold text-sun">404</p>
+      <h1 className="font-display text-4xl font-bold">{t('notFound.title')}</h1>
       <p className="max-w-md text-lg">{t('notFound.description')}</p>
       <div className="flex flex-wrap gap-3">
         <Button asChild size="lg" className="bg-sun text-night hover:bg-white">

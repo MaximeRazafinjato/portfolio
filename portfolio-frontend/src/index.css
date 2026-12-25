@@ -50,7 +50,7 @@
   --color-rust: var(--rust);
 
   --font-sans: "Figtree Variable", ui-sans-serif, system-ui, sans-serif;
-  --font-serif: "Literata Variable", ui-serif, Georgia, serif;
+  --font-display: "Bricolage Grotesque Variable", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
 }
 

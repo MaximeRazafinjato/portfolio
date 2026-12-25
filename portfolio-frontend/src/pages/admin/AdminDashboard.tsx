@@ -31,7 +31,7 @@ export default function AdminDashboard() {
 
   return (
     <div className="space-y-10">
-      <h1 className="font-serif text-4xl font-medium">Contenu du site</h1>
+      <h1 className="font-display text-4xl font-bold">Contenu du site</h1>
       {ADMIN_SECTION_GROUPS.map(({ title, sections }) => (
         <section key={title}>
           <h2 className="mb-2 text-lg font-semibold">{title}</h2>

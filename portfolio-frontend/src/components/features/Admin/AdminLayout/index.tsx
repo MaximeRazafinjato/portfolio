@@ -21,7 +21,7 @@ export default function AdminLayout() {
   if (!isAuthenticated) {
     return (
       <div className="flex h-screen flex-col items-center justify-center gap-4">
-        <h1 className="font-serif text-3xl font-medium">Admin - Connexion requise</h1>
+        <h1 className="font-display text-3xl font-bold">Admin - Connexion requise</h1>
         <Button onClick={() => loginWithRedirect({
           authorizationParams: {
             redirect_uri: `${window.location.origin}/admin`
@@ -36,7 +36,7 @@ export default function AdminLayout() {
   if (user?.email !== import.meta.env.VITE_ADMIN_EMAIL) {
     return (
       <div className="flex h-screen flex-col items-center justify-center gap-4">
-        <h1 className="font-serif text-3xl font-medium">Accès refusé</h1>
+        <h1 className="font-display text-3xl font-bold">Accès refusé</h1>
         <p className="text-muted-foreground">Vous n'avez pas les droits d'accès à l'administration.</p>
         <div className="flex gap-2">
           <Button variant="outline" asChild>
@@ -55,7 +55,7 @@ export default function AdminLayout() {
   return (
     <div className="min-h-screen bg-background lg:grid lg:grid-cols-[250px_minmax(0,1fr)]">
       <aside className="flex flex-col gap-4 bg-night px-4 py-4 text-white lg:sticky lg:top-0 lg:h-screen lg:gap-7 lg:overflow-y-auto lg:py-7">
-        <Link to="/admin" className="px-3 font-serif text-2xl">
+        <Link to="/admin" className="px-3 font-display text-2xl font-bold">
           Administration
         </Link>
         <nav aria-label="Administration" className="flex gap-6 overflow-x-auto lg:flex-col">
