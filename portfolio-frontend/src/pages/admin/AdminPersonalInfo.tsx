@@ -99,7 +99,7 @@ export default function AdminPersonalInfo() {
 
   return (
     <div className="space-y-6">
-      <h2 className="text-2xl font-bold">Informations personnelles</h2>
+      <h1 className="font-display text-3xl font-bold">Informations personnelles</h1>
 
       <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
         <Card>

@@ -4,8 +4,8 @@
   "description": "Portfolio de Maxime Razafinjato - Responsable QA et Développeur Full-Stack",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#f8f6f1",
-  "theme_color": "#e63327",
+  "background_color": "#ffffff",
+  "theme_color": "#0c2a35",
   "lang": "fr",
   "icons": [
     {

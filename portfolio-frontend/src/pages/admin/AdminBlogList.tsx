@@ -8,7 +8,7 @@ export default function AdminBlogList() {
   return (
     <div className="space-y-6">
       <div className="flex items-center justify-between">
-        <h2 className="text-2xl font-bold">Gestion du Blog</h2>
+        <h1 className="font-display text-3xl font-bold">Gestion du Blog</h1>
         <Button asChild>
           <Link to="/admin/blog/new">
             <Plus className="mr-2 h-4 w-4" />

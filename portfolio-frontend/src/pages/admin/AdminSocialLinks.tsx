@@ -104,7 +104,7 @@ export default function AdminSocialLinks() {
   return (
     <div className="space-y-6">
       <div className="flex items-center justify-between">
-        <h2 className="text-2xl font-bold">Réseaux sociaux</h2>
+        <h1 className="font-display text-3xl font-bold">Réseaux sociaux</h1>
         <Button onClick={openCreateDialog}>
           <Plus className="mr-2 h-4 w-4" />
           Ajouter
