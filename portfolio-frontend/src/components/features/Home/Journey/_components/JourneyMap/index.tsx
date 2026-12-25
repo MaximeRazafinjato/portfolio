@@ -6,6 +6,9 @@ import { useLocale } from '@/hooks/useLocale'
 import { cn } from '@/lib/utils'
 import type { JourneyRoute } from '../../routes'
 
+const PIN_PATH =
+  'M0 0C-5-12-18-22-18-36a18 18 0 1 1 36 0C18-22 5-12 0 0ZM0-43a7 7 0 1 0 0 14a7 7 0 1 0 0-14Z'
+
 interface JourneyMapProps {
   routes: JourneyRoute[]
   activeIndex: number
@@ -51,7 +54,7 @@ export default function JourneyMap({ routes, activeIndex, activeCities, onSelect
             transform={`translate(${city.x},${city.y})`}
             onClick={() => onSelectCity(city.id)}
           >
-            <circle />
+            {activeCities.includes(city) ? <path className="map-pin" d={PIN_PATH} /> : <circle />}
             <text textAnchor={city.anchor} style={getLabelStyle(city)}>
               {city.label[locale]}
             </text>
