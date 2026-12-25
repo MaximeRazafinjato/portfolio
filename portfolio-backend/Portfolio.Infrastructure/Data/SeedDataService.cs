@@ -125,8 +125,8 @@ public class SeedDataService(PortfolioDbContext context)
                 PeriodEnd = null,
                 LocationFr = "Rouen, responsable QA",
                 LocationEn = "Rouen, QA lead",
-                DescriptionFr = "Stratégie de test de FTEL, bâtie de zéro",
-                DescriptionEn = "FTEL's test strategy, built from scratch",
+                DescriptionFr = "Stratégie de test de FTEL bâtie de zéro, transition vers le code assisté par IA",
+                DescriptionEn = "FTEL's test strategy built from scratch, transition to AI-assisted coding",
                 FlagEmoji = "🇫🇷",
                 DisplayOrder = 3
             }

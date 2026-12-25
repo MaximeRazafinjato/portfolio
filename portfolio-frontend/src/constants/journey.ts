@@ -98,8 +98,8 @@ export const fallbackEducation = [
     periodStart: '2023-09-01T00:00:00+00:00',
     locationFr: 'Rouen, responsable QA',
     locationEn: 'Rouen, QA lead',
-    descriptionFr: 'Stratégie de test de FTEL, bâtie de zéro',
-    descriptionEn: "FTEL's test strategy, built from scratch",
+    descriptionFr: 'Stratégie de test de FTEL bâtie de zéro, transition vers le code assisté par IA',
+    descriptionEn: "FTEL's test strategy built from scratch, transition to AI-assisted coding",
     displayOrder: 3,
   },
 ]
