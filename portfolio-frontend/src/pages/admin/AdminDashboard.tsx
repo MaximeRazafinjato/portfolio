@@ -39,7 +39,7 @@ export default function AdminDashboard() {
             {sections.map(({ to, label, icon: Icon }) => (
               <li key={to} className="border-t">
                 <Link to={to} className="flex min-h-14 items-center gap-4 px-2 hover:bg-muted">
-                  <Icon className="size-5 text-rust" />
+                  <Icon className="size-5 text-bougainvillea" />
                   <span className="mr-auto font-medium">{label}</span>
                   <span className="tabular-nums text-muted-foreground">{counts[to]}</span>
                   <ChevronRight className="size-5 text-muted-foreground" />

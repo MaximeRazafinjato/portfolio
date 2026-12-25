@@ -47,7 +47,7 @@
   --color-lagoon: var(--lagoon);
   --color-foam: var(--foam);
   --color-sun: var(--sun);
-  --color-rust: var(--rust);
+  --color-bougainvillea: var(--bougainvillea);
 
   --font-sans: "Figtree Variable", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Bricolage Grotesque Variable", ui-sans-serif, system-ui, sans-serif;
@@ -62,7 +62,7 @@
   --foam: #bcd9dc;
   --mist: #e4eff0;
   --sun: #ffb648;
-  --rust: #a84300;
+  --bougainvillea: #94265f;
   --line: #b5c9cd;
 
   --radius: 0.5rem;
@@ -83,9 +83,9 @@
   --destructive: #b3261e;
   --border: var(--line);
   --input: #7f9aa2;
-  --ring: var(--rust);
+  --ring: var(--bougainvillea);
   --chart-1: var(--night);
-  --chart-2: var(--rust);
+  --chart-2: var(--bougainvillea);
   --chart-3: var(--lagoon-bright);
   --chart-4: var(--sun);
   --chart-5: var(--foam);
@@ -96,7 +96,7 @@
   --sidebar-accent: var(--mist);
   --sidebar-accent-foreground: var(--night);
   --sidebar-border: var(--line);
-  --sidebar-ring: var(--rust);
+  --sidebar-ring: var(--bougainvillea);
 }
 
 @layer base {
