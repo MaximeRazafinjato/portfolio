@@ -16,7 +16,7 @@
   }
 
   .site :focus-visible {
-    outline: 3px solid var(--rust);
+    outline: 3px solid var(--bougainvillea);
     outline-offset: 3px;
   }
 
@@ -96,7 +96,7 @@
   }
 
   .tab-bar [aria-current] {
-    color: var(--rust);
+    color: var(--bougainvillea);
   }
 
   .tab-bar [aria-current] svg {
@@ -134,7 +134,7 @@
   }
 
   .blog-list a:hover h2 {
-    color: var(--rust);
+    color: var(--bougainvillea);
   }
 
   .blog-list time,
@@ -167,7 +167,7 @@
   }
 
   .article-back:hover {
-    color: var(--rust);
+    color: var(--bougainvillea);
   }
 
   .article h1 {
@@ -207,7 +207,7 @@
   }
 
   .article-body a {
-    color: var(--rust);
+    color: var(--bougainvillea);
     text-decoration: underline;
     text-underline-offset: 0.2em;
   }

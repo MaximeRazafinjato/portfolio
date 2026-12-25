@@ -92,7 +92,7 @@
   }
 
   .intro-keywords strong {
-    color: var(--rust);
+    color: var(--bougainvillea);
     font-family: var(--font-display);
     font-size: 17px;
     font-weight: 700;
@@ -264,7 +264,7 @@
   }
 
   .journey-steps time {
-    color: var(--rust);
+    color: var(--bougainvillea);
     font-weight: 650;
   }
 
@@ -370,7 +370,7 @@
   }
 
   .projects svg {
-    color: var(--rust);
+    color: var(--bougainvillea);
   }
 
   .contact {
@@ -582,7 +582,7 @@
     }
 
     .journey-steps [aria-pressed="true"] {
-      border-top-color: var(--rust);
+      border-top-color: var(--bougainvillea);
     }
 
     .journey-step-title {
@@ -615,7 +615,7 @@
     }
 
     .journey-steps :is(button:hover, [aria-pressed="true"]) .journey-pin {
-      color: var(--rust);
+      color: var(--bougainvillea);
     }
 
     .details {
@@ -675,7 +675,7 @@
     .projects a:hover strong,
     .projects-more:hover,
     .contact li a:hover {
-      color: var(--rust);
+      color: var(--bougainvillea);
     }
 
     .projects a > span > span {
