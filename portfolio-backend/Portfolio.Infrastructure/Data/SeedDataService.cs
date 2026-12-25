@@ -281,55 +281,18 @@ public class SeedDataService(PortfolioDbContext context)
         if (await context.Projects.AnyAsync(cancellationToken))
             return;
 
-        context.Projects.AddRange(
-            new Project
-            {
-                Id = Guid.NewGuid(),
-                Name = "POC-Keycloak",
-                DescriptionFr = "Une connexion sécurisée de bout en bout : identification OIDC, rôles et déconnexion unique.",
-                DescriptionEn = "Secure sign-in from end to end: OIDC authentication, roles and single logout.",
-                Technologies = ".NET 9,React 19,TypeScript,Keycloak,Docker,SQL Server",
-                GithubUrl = "https://github.com/MaximeRazafinjato/POC-Keycloak",
-                FeaturesFr = "[\"Login OIDC via Authorization Code avec PKCE\",\"Validation cryptographique des tokens JWT via JWKS\",\"Autorisations par rôles (admin/user)\",\"Single Logout avec purge de session\"]",
-                FeaturesEn = "[\"OIDC Login via Authorization Code with PKCE\",\"Cryptographic JWT token validation via JWKS\",\"Role-based authorization (admin/user)\",\"Single Logout with session purge\"]",
-                DisplayOrder = 0
-            },
-            new Project
-            {
-                Id = Guid.NewGuid(),
-                Name = "POC-SIG",
-                DescriptionFr = "Une carte interactive pour consulter, sélectionner et exporter des données géographiques.",
-                DescriptionEn = "An interactive map to browse, select and export geographic data.",
-                Technologies = "React 18,TypeScript,Leaflet,.NET 9,SQL Server,Docker",
-                GithubUrl = "https://github.com/MaximeRazafinjato/POC-SIG",
-                FeaturesFr = "[\"Export GeoJSON/CSV\",\"Sélection spatiale multi-couches\",\"Mode sombre/clair avec glassmorphism\"]",
-                FeaturesEn = "[\"GeoJSON/CSV export\",\"Multi-layer spatial selection\",\"Dark/light mode with glassmorphism\"]",
-                DisplayOrder = 1
-            },
-            new Project
-            {
-                Id = Guid.NewGuid(),
-                Name = "POC Mindmap",
-                DescriptionFr = "Un fichier Excel en entrée, une carte mentale interactive en sortie.",
-                DescriptionEn = "An Excel file goes in, an interactive mind map comes out.",
-                Technologies = "React,TypeScript,Vite,Tailwind CSS",
-                GithubUrl = "https://github.com/MaximeRazafinjato/poc-mindmap",
-                FeaturesFr = "[\"Conversion de données tabulaires en mindmap\",\"Représentations graphiques interactives\"]",
-                FeaturesEn = "[\"Tabular data to mindmap conversion\",\"Interactive graph representations\"]",
-                DisplayOrder = 2
-            },
-            new Project
-            {
-                Id = Guid.NewGuid(),
-                Name = "AFKTradeNotification",
-                DescriptionFr = "Un message Discord quand un joueur de Path of Exile propose un échange pendant votre absence.",
-                DescriptionEn = "A Discord message when a Path of Exile player offers a trade while you are away.",
-                Technologies = ".NET 8,Discord API,Regex",
-                GithubUrl = "https://github.com/MaximeRazafinjato/AFKTradeNotification",
-                FeaturesFr = "[\"Surveillance des logs en temps réel\",\"Notifications Discord automatiques pour les joueurs AFK\"]",
-                FeaturesEn = "[\"Real-time log monitoring\",\"Automatic Discord notifications for AFK players\"]",
-                DisplayOrder = 3
-            }
-        );
+        context.Projects.Add(new Project
+        {
+            Id = Guid.NewGuid(),
+            Name = "Tily",
+            DescriptionFr = "Un terminal Windows pour suivre plusieurs agents Claude Code à la fois, avec vue Git, worktrees et navigateur intégré.",
+            DescriptionEn = "A Windows terminal to keep track of several Claude Code agents at once, with a Git view, worktrees and a built-in browser.",
+            Technologies = ".NET 10,WinUI 3,React 19,TypeScript,Tailwind CSS",
+            GithubUrl = "https://github.com/MaximeRazafinjato/tily",
+            ImageUrl = "/images/tily.webp",
+            FeaturesFr = "[\"Workspaces, onglets et terminaux côte à côte\",\"Suivi des agents Claude Code et notifications\",\"Vue Git, pull requests et worktrees\",\"Navigateur intégré, pilotable par Claude Code\"]",
+            FeaturesEn = "[\"Workspaces, tabs and split terminals\",\"Claude Code agent tracking and notifications\",\"Git view, pull requests and worktrees\",\"Built-in browser that Claude Code can drive\"]",
+            DisplayOrder = 0
+        });
     }
 }
