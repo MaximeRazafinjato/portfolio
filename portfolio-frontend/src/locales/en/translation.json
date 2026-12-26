@@ -79,5 +79,126 @@
     "indianOcean": "Indian Ocean",
     "yearsLabel": "Journey years",
     "stepsLabel": "Journey steps"
+  },
+  "services": {
+    "seoTitle": "Claude training and automation",
+    "seoDescription": "Claude training for teams, developers or not, and connected or custom-built software for small businesses.",
+    "hero": {
+      "title": "I train your teams to use AI and automate your repetitive tasks.",
+      "training": {
+        "audience": "For your teams, developers or not",
+        "offer": "Claude training"
+      },
+      "automation": {
+        "audience": "For your company",
+        "offer": "Connected or custom software"
+      }
+    },
+    "training": {
+      "title": "Speed up your teams’ work with Claude",
+      "lead": "A one-day course, and not only for developers. Eight people at most.",
+      "steps": {
+        "morning": {
+          "when": "Morning",
+          "title": "Start from your work",
+          "text": "Give the right context and ask for proof."
+        },
+        "afternoon": {
+          "when": "Early afternoon",
+          "title": "Work through a real case",
+          "text": "A ticket, a report or a file, through to a checked result."
+        },
+        "evening": {
+          "when": "Late afternoon",
+          "title": "Set up safeguards",
+          "text": "Data to protect, checks, costs and a team charter."
+        },
+        "followUp": {
+          "when": "Three weeks later",
+          "title": "Review progress together",
+          "text": "A one-hour video call to measure progress."
+        }
+      },
+      "dayPrice": "€1,000",
+      "dayUnit": "per day, or €500 per half-day",
+      "priceDetails": "Preparation and follow-up included, travel charged separately.",
+      "topicsTitle": "Can be adapted to your team",
+      "topics": {
+        "documents": {
+          "title": "RAG",
+          "text": "Answers drawn from your documentation."
+        },
+        "agents": {
+          "title": "Agents",
+          "text": "Tools, limits and tests."
+        },
+        "local": {
+          "title": "Local LLMs",
+          "text": "A model running on your own machines."
+        }
+      }
+    },
+    "automation": {
+      "title": "Connect your company’s software, or build your own",
+      "lead": "I connect the software you already use. If something is missing, I build it.",
+      "examplesTitle": "Journeys we can automate",
+      "sectors": {
+        "construction": {
+          "name": "Construction and maintenance",
+          "start": "Site",
+          "middle": "Quote",
+          "end": "Accounts"
+        },
+        "training": {
+          "name": "Training organisations",
+          "start": "Missing document",
+          "middle": "Reminder",
+          "end": "Complete file"
+        },
+        "accounting": {
+          "name": "Accounting firms",
+          "start": "Receipt needed",
+          "middle": "Client reminder",
+          "end": "Document filed"
+        },
+        "cleaning": {
+          "name": "Cleaning",
+          "start": "Actual hours",
+          "middle": "Payroll",
+          "end": "Invoice"
+        }
+      },
+      "stepsTitle": "How it works",
+      "steps": {
+        "show": "You show me what you need.",
+        "quote": "I estimate the work.",
+        "connect": "I build it, you check it."
+      },
+      "price": "Custom quote",
+      "priceDetails": "A fixed price, agreed before starting.",
+      "topicsTitle": "What I can do with AI",
+      "topics": {
+        "documents": {
+          "title": "An assistant that knows your documents",
+          "text": "It looks for the answer in your contracts, quotes and procedures, and shows where it came from."
+        },
+        "agents": {
+          "title": "An agent that prepares the work",
+          "text": "It reads a request, fills in the file and waits for your approval before sending anything."
+        },
+        "local": {
+          "title": "AI installed on your premises",
+          "text": "The model runs on your own hardware: your documents are not sent to an AI provider."
+        }
+      }
+    },
+    "about": {
+      "title": "Quality first",
+      "text": "QA lead and developer in Rouen, France, I have built a quality strategy from scratch and supported developers in their move to AI-assisted coding. My rule: saving time only counts if the result is reliable."
+    },
+    "contact": {
+      "title": "Let’s talk for 15 minutes",
+      "text": "Your team and AI, or the task that weighs on you: I’ll tell you honestly whether I can help."
+    }
   }
 }
