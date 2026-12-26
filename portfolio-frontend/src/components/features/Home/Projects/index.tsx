@@ -25,7 +25,15 @@ export default function Projects() {
             <li key={project.name}>
               {project.imageUrl && <ZoomableImage src={project.imageUrl} name={project.name} />}
               <div>
-                <strong>{url ? <a href={url}>{project.name}</a> : project.name}</strong>
+                <strong>
+                  {url ? (
+                    <a href={url} target="_blank" rel="noopener noreferrer">
+                      {project.name}
+                    </a>
+                  ) : (
+                    project.name
+                  )}
+                </strong>
                 <p>{locale === 'fr' ? project.descriptionFr : project.descriptionEn}</p>
               </div>
             </li>
@@ -33,7 +41,7 @@ export default function Projects() {
         })}
       </ul>
       {githubProfile && (
-        <a className="projects-more" href={githubProfile.url}>
+        <a className="projects-more" href={githubProfile.url} target="_blank" rel="noopener noreferrer">
           {t('projects.others')}
           <ChevronRight aria-hidden="true" />
         </a>
