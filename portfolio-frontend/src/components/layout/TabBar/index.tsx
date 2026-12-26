@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom'
+import { Link, useLocation } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { CodeXml, Mail, MapPin, Newspaper, UserRound } from 'lucide-react'
 import { HOME_SECTION_IDS, SECTION_IDS } from '@/constants/navigation'
@@ -13,9 +13,10 @@ interface TabBarProps {
 
 export default function TabBar({ isHomePage }: TabBarProps) {
   const { t } = useTranslation()
+  const { pathname } = useLocation()
   const hasArticles = useHasArticles()
   const activeSection = useActiveSection(HOME_SECTION_IDS)
-  const activeTab = isHomePage ? activeSection : BLOG_TAB_ID
+  const activeTab = isHomePage ? activeSection : pathname.split('/')[1]
 
   const tabs = [
     { id: SECTION_IDS.profile, to: `/#${SECTION_IDS.profile}`, label: t('nav.me'), icon: UserRound },

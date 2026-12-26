@@ -5,6 +5,7 @@ const MainLayout = lazy(() => import('@/components/layout/MainLayout'))
 const HomePage = lazy(() => import('@/pages/HomePage'))
 const BlogListPage = lazy(() => import('@/pages/blog/BlogListPage'))
 const BlogDetailPage = lazy(() => import('@/pages/BlogDetailPage'))
+const ServicesPage = lazy(() => import('@/pages/ServicesPage'))
 const AdminLayout = lazy(() => import('@/components/features/Admin/AdminLayout'))
 const AdminDashboard = lazy(() => import('@/pages/admin/AdminDashboard'))
 const AdminPersonalInfo = lazy(() => import('@/pages/admin/AdminPersonalInfo'))
@@ -52,6 +53,10 @@ export const router = createBrowserRouter([
       {
         path: 'blog/:slug',
         element: withSuspense(BlogDetailPage),
+      },
+      {
+        path: 'services',
+        element: withSuspense(ServicesPage),
       },
     ],
   },

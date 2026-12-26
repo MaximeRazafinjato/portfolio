@@ -19,7 +19,10 @@
   },
   "projects": {
     "title": "Projets personnels",
-    "others": "Mes autres projets sur GitHub"
+    "others": "Mes autres projets sur GitHub",
+    "enlarge": "Agrandir l’image de {{name}}",
+    "imageAlt": "Capture d’écran de {{name}}",
+    "close": "Fermer"
   },
   "blog": {
     "title": "Blog",
@@ -76,5 +79,126 @@
     "indianOcean": "Océan Indien",
     "yearsLabel": "Années du parcours",
     "stepsLabel": "Étapes du parcours"
+  },
+  "services": {
+    "seoTitle": "Formation à Claude et automatisation",
+    "seoDescription": "Formation à Claude pour les équipes, développeurs ou non, et logiciels reliés ou créés sur mesure pour les PME.",
+    "hero": {
+      "title": "Je forme vos équipes à l’IA et j’automatise vos tâches répétitives.",
+      "training": {
+        "audience": "Pour vos équipes, développeurs ou non",
+        "offer": "La formation à Claude"
+      },
+      "automation": {
+        "audience": "Pour votre entreprise",
+        "offer": "Des logiciels reliés ou sur mesure"
+      }
+    },
+    "training": {
+      "title": "Accélérer le travail de vos équipes avec Claude",
+      "lead": "Une journée de formation, et pas seulement pour les développeurs. Huit personnes maximum.",
+      "steps": {
+        "morning": {
+          "when": "Matin",
+          "title": "Partir de votre travail",
+          "text": "Donner le bon contexte et demander des preuves."
+        },
+        "afternoon": {
+          "when": "Début d’après-midi",
+          "title": "Traiter un vrai cas",
+          "text": "Un ticket, un rapport ou un dossier, jusqu’au résultat vérifié."
+        },
+        "evening": {
+          "when": "Fin d’après-midi",
+          "title": "Poser les garde-fous",
+          "text": "Données à protéger, vérifications, coûts et charte d’équipe."
+        },
+        "followUp": {
+          "when": "Trois semaines après",
+          "title": "Faire le point ensemble",
+          "text": "Une heure en visio pour mesurer les progrès."
+        }
+      },
+      "dayPrice": "1 000 €",
+      "dayUnit": "la journée, ou 500 € la demi-journée",
+      "priceDetails": "Préparation et suivi compris, déplacement en plus.",
+      "topicsTitle": "À adapter selon votre équipe",
+      "topics": {
+        "documents": {
+          "title": "RAG",
+          "text": "Des réponses tirées de votre documentation."
+        },
+        "agents": {
+          "title": "Agents",
+          "text": "Des outils, des limites et des tests."
+        },
+        "local": {
+          "title": "LLM local",
+          "text": "Un modèle qui tourne sur vos machines."
+        }
+      }
+    },
+    "automation": {
+      "title": "Relier les logiciels de votre entreprise, ou créer le vôtre",
+      "lead": "Je relie les logiciels que vous utilisez déjà. S’il en manque un, je le développe.",
+      "examplesTitle": "Des trajets que l’on peut automatiser",
+      "sectors": {
+        "construction": {
+          "name": "Bâtiment et maintenance",
+          "start": "Chantier",
+          "middle": "Devis",
+          "end": "Comptabilité"
+        },
+        "training": {
+          "name": "Organismes de formation",
+          "start": "Pièce manquante",
+          "middle": "Relance",
+          "end": "Dossier complet"
+        },
+        "accounting": {
+          "name": "Cabinets comptables",
+          "start": "Justificatif attendu",
+          "middle": "Relance du client",
+          "end": "Pièce classée"
+        },
+        "cleaning": {
+          "name": "Nettoyage",
+          "start": "Heures réelles",
+          "middle": "Paie",
+          "end": "Facture"
+        }
+      },
+      "stepsTitle": "Comment ça se passe",
+      "steps": {
+        "show": "Vous me montrez votre besoin.",
+        "quote": "Je chiffre le travail.",
+        "connect": "Je le réalise, vous vérifiez."
+      },
+      "price": "Sur devis",
+      "priceDetails": "Un prix fixe, annoncé avant de commencer.",
+      "topicsTitle": "Ce que je peux faire avec l’IA",
+      "topics": {
+        "documents": {
+          "title": "Un assistant qui connaît vos documents",
+          "text": "Il cherche la réponse dans vos contrats, devis et procédures, et montre d’où elle vient."
+        },
+        "agents": {
+          "title": "Un agent qui prépare le travail",
+          "text": "Il lit une demande, remplit le dossier et attend votre validation avant tout envoi."
+        },
+        "local": {
+          "title": "Une IA installée chez vous",
+          "text": "Le modèle tourne sur votre matériel : vos documents ne partent pas chez un fournisseur d’IA."
+        }
+      }
+    },
+    "about": {
+      "title": "La qualité d’abord",
+      "text": "Responsable QA et développeur à Rouen, j’ai bâti une stratégie qualité de zéro et accompagné des développeurs vers le code assisté par IA. Ma règle : gagner du temps ne compte que si le résultat est fiable."
+    },
+    "contact": {
+      "title": "Parlons-en 15 minutes",
+      "text": "Votre équipe et l’IA, ou la tâche qui vous pèse : je vous dirai franchement si je peux aider."
+    }
   }
 }

@@ -1,19 +1,14 @@
-import { useEffect } from 'react'
-import { useLocation } from 'react-router-dom'
 import SEO from '@/components/common/SEO'
 import Contact from '@/components/features/Home/Contact'
 import Intro from '@/components/features/Home/Intro'
 import Journey from '@/components/features/Home/Journey'
 import Projects from '@/components/features/Home/Projects'
 import { LAND_PATH } from '@/constants/map-paths'
+import { useScrollToHash } from '@/hooks/useScrollToHash'
 import '@/styles/home.css'
 
 export default function HomePage() {
-  const { hash, key } = useLocation()
-
-  useEffect(() => {
-    if (hash) document.getElementById(hash.slice(1))?.scrollIntoView()
-  }, [hash, key])
+  useScrollToHash()
 
   return (
     <>
