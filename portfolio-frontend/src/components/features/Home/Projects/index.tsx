@@ -5,6 +5,7 @@ import { fallbackProjects } from '@/constants/projects'
 import { useProjectsQuery } from '@/domains/portfolio'
 import { useContactDetails } from '@/hooks/useContactDetails'
 import { useLocale } from '@/hooks/useLocale'
+import ZoomableImage from './_components/ZoomableImage'
 
 export default function Projects() {
   const { t } = useTranslation()
@@ -20,17 +21,15 @@ export default function Projects() {
       <ul>
         {projects.map((project) => {
           const url = ('demoUrl' in project && project.demoUrl) || project.githubUrl
-          const content = (
-            <>
-              {project.imageUrl && <img src={project.imageUrl} alt="" loading="lazy" />}
-              <span>
-                <strong>{project.name}</strong>
-                <span>{locale === 'fr' ? project.descriptionFr : project.descriptionEn}</span>
-              </span>
-              {url && <ChevronRight aria-hidden="true" />}
-            </>
+          return (
+            <li key={project.name}>
+              {project.imageUrl && <ZoomableImage src={project.imageUrl} name={project.name} />}
+              <div>
+                <strong>{url ? <a href={url}>{project.name}</a> : project.name}</strong>
+                <p>{locale === 'fr' ? project.descriptionFr : project.descriptionEn}</p>
+              </div>
+            </li>
           )
-          return <li key={project.name}>{url ? <a href={url}>{content}</a> : <div>{content}</div>}</li>
         })}
       </ul>
       {githubProfile && (

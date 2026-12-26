@@ -19,7 +19,10 @@
   },
   "projects": {
     "title": "Projets personnels",
-    "others": "Mes autres projets sur GitHub"
+    "others": "Mes autres projets sur GitHub",
+    "enlarge": "Agrandir l’image de {{name}}",
+    "imageAlt": "Capture d’écran de {{name}}",
+    "close": "Fermer"
   },
   "blog": {
     "title": "Blog",
