@@ -33,7 +33,7 @@ export default function Contact() {
         )}
         {links.map(({ platform, url }) => (
           <li key={platform}>
-            <a href={url}>
+            <a href={url} target="_blank" rel="noopener noreferrer">
               {platform}
               <ChevronRight aria-hidden="true" />
             </a>

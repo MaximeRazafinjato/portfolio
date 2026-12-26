@@ -4,6 +4,7 @@ import { ArrowLeft } from 'lucide-react'
 import ReactMarkdown from 'react-markdown'
 import rehypeHighlight from 'rehype-highlight'
 import remarkGfm from 'remark-gfm'
+import MarkdownLink from '@/components/common/MarkdownLink'
 import ReadingProgressBar from '@/components/common/ReadingProgressBar'
 import SEO from '@/components/common/SEO'
 import { Skeleton } from '@/components/ui/skeleton'
@@ -64,7 +65,7 @@ export default function BlogDetailPage() {
         <p className="article-meta">{metadata.join(', ')}</p>
         {article.coverImageUrl && <img src={article.coverImageUrl} alt="" className="article-cover" />}
         <div className="article-body">
-          <ReactMarkdown remarkPlugins={[remarkGfm]} rehypePlugins={[rehypeHighlight]}>
+          <ReactMarkdown remarkPlugins={[remarkGfm]} rehypePlugins={[rehypeHighlight]} components={{ a: MarkdownLink }}>
             {content}
           </ReactMarkdown>
         </div>
