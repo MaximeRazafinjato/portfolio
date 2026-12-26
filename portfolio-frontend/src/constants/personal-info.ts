@@ -2,7 +2,10 @@ export const personalInfo = {
   name: 'Maxime Razafinjato',
   email: 'maximerazafinjato@gmail.com',
   phone: '+33 7 61 38 40 72',
-  cvUrl: '/cv/maxime-razafinjato-cv-en.pdf',
+  cvUrls: {
+    fr: '/cv/maxime-razafinjato-cv-fr.pdf',
+    en: '/cv/maxime-razafinjato-cv-en.pdf',
+  },
 } as const
 
 export const socialLinks = [

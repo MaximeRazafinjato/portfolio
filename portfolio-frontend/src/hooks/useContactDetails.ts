@@ -1,7 +1,9 @@
 import { personalInfo, socialLinks } from '@/constants/personal-info'
 import { usePersonalInfoQuery, useSocialLinksQuery } from '@/domains/profile'
+import { useLocale } from '@/hooks/useLocale'
 
 export function useContactDetails() {
+  const locale = useLocale()
   const { data: apiPersonalInfo } = usePersonalInfoQuery()
   const { data: apiSocialLinks } = useSocialLinksQuery()
 
@@ -14,7 +16,7 @@ export function useContactDetails() {
     emailHref: `mailto:${email}`,
     phone,
     phoneHref: phone ? `tel:${phone.replace(/\s/g, '')}` : undefined,
-    cvUrl: apiPersonalInfo?.cvUrl || personalInfo.cvUrl,
+    cvUrl: personalInfo.cvUrls[locale],
     links: apiSocialLinks?.length ? apiSocialLinks : socialLinks,
   }
 }
